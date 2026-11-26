@@ -1435,6 +1435,19 @@ html{scroll-padding-top:88px}
 .av-end .q{font-size:1.15rem;font-weight:800;color:var(--ink)}
 .av-ctas{display:flex;flex-wrap:wrap;gap:12px 14px;margin-top:18px}
 .av-ctas [hidden]{display:none}
+
+.av-demo{margin:4px 0 34px;text-align:center}
+.av-demo-btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;
+  min-height:64px;padding:16px 40px;border-radius:var(--radius-pill, 999px);
+  background:var(--brand-purple);color:var(--white);text-decoration:none;
+  font-size:1.25rem;font-weight:800;line-height:1.2;
+  box-shadow:var(--elev-2);transition:transform var(--dur-base) var(--ease-standard),box-shadow var(--dur-base) var(--ease-standard)}
+.av-demo-btn::before{content:"";width:0;height:0;border-block:9px solid transparent;
+  border-left:15px solid var(--white)}            
+.av-demo-btn:hover{transform:translateY(-2px);box-shadow:var(--elev-3, var(--elev-2))}
+.av-demo-btn:focus-visible{outline:3px solid var(--brand-purple);outline-offset:4px}
+.av-demo-btn[hidden]{display:none}
+@media (max-width:560px){ .av-demo-btn{display:flex;width:100%;padding:16px 20px} }
 .av-sign{margin:28px 0 0;font-size:.92rem;font-style:italic;color:var(--ink-dim);line-height:1.7}
 
 .av-form{padding:56px 0;border-top:1px solid var(--hair);margin-top:48px}
@@ -1539,6 +1552,8 @@ html{scroll-padding-top:88px}
       </div>
     </div>
 
+    <p class="av-demo"><a class="av-demo-btn" href="https://app.powerbi.com/view?r=eyJrIjoiOWFmYmUzNDEtMzQ2Zi00YWZkLWI3MWMtOTgwZGI3N2M0MDI0IiwidCI6IjhhMTAyOTdlLTAyYzEtNGI1MC05YmFlLWY5MWY0OGM5MjVlNSIsImMiOjl9" target="_blank" rel="noopener" id="avDemo" data-i18n="av.demo">לראות דמו</a></p>
+
     <h3 data-i18n="av.s1.h">גדלנו ב-10%. אז למה לא לפתוח שמפניה?</h3>
     <p data-i18n="av.s1.1">המסך הראשון מראה 2.2 מיליון יחידות תקינות מתחילת השנה, כמעט 10% יותר מאשתקד. נשמע מצוין.</p>
     <p data-i18n="av.s1.2">אבל באותו מסך, בפינה, מופיעה התפוקה: 85.4%, מול יעד של 94%, ונמוכה גם מאשתקד.</p>
@@ -1624,7 +1639,6 @@ html{scroll-padding-top:88px}
       <p data-i18n="av.end.p">בשיחת היכרות של 20 דקות נעבור יחד על אקסל אחד שאתם עובדים איתו היום, ונראה מה מילון הנתונים שלכם צריך.</p>
       <div class="av-ctas">
         <a class="btn btn-fill" href="#contact" id="avCta" data-i18n="av.cta">לקביעת שיחת היכרות</a>
-        <a class="btn btn-line" href="#" id="avDemo" data-i18n="av.demo" hidden>לראות דמו</a>
       </div>
     </div>
 
