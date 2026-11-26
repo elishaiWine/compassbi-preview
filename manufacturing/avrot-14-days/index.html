@@ -1426,9 +1426,9 @@ html{scroll-padding-top:88px}
 .av-ctl button:hover{background:var(--panel-2)}
 .av-ctl button:focus-visible{outline:2px solid var(--brand-purple);outline-offset:2px}
 .av-ctl button[disabled]{opacity:.35;cursor:default}
+
+[dir="ltr"] .av-arr{display:inline-block;transform:scaleX(-1)}
 .av-count{min-width:4.5em;text-align:center;font-size:.9rem;color:var(--ink-dim);font-variant-numeric:tabular-nums}
-.av-ph{margin:6px 0 30px;padding:48px 24px;border-radius:var(--edge);border:1px dashed var(--hair-strong, var(--hair));
-       background:var(--panel-2);text-align:center;color:var(--ink-dim)}
 
 .av-end{margin-top:40px;padding:30px 28px;border-radius:var(--edge);background:var(--panel-2)}
 .av-end p{margin:0 0 12px;color:var(--ink-dim);line-height:1.8}
@@ -1546,9 +1546,9 @@ html{scroll-padding-top:88px}
         </figure>
       </div>
       <div class="av-ctl" hidden>
-        <button type="button" id="avPrev" aria-label="המסך הקודם" data-i18n-al="av.prev" aria-controls="avTrack">&rsaquo;</button>
+        <button type="button" id="avPrev" aria-label="המסך הקודם" data-i18n-al="av.prev" aria-controls="avTrack"><span class="av-arr" aria-hidden="true">&rsaquo;</span></button>
         <span class="av-count" id="avCount" dir="ltr" aria-live="polite">1 / 5</span>
-        <button type="button" id="avNext" aria-label="המסך הבא" data-i18n-al="av.next" aria-controls="avTrack">&lsaquo;</button>
+        <button type="button" id="avNext" aria-label="המסך הבא" data-i18n-al="av.next" aria-controls="avTrack"><span class="av-arr" aria-hidden="true">&lsaquo;</span></button>
       </div>
     </div>
 
@@ -1795,7 +1795,6 @@ html{scroll-padding-top:88px}
     "av.shot.8":"OEE and its components by month",
     "av.prev":"Previous screen",
     "av.next":"Next screen",
-    "av.ph":"The English screens are on their way.",
     "av.s1.h":"We grew 10%. So why not open the champagne?",
     "av.s1.1":"The first screen shows 2.2 million good units year to date, almost 10% more than last year. Sounds excellent.",
     "av.s1.2":"But on the same screen, in the corner, there's performance: 85.4%, against a target of 94%, and lower than last year too.",

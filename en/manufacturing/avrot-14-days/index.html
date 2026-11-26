@@ -1426,9 +1426,9 @@ html{scroll-padding-top:88px}
 .av-ctl button:hover{background:var(--panel-2)}
 .av-ctl button:focus-visible{outline:2px solid var(--brand-purple);outline-offset:2px}
 .av-ctl button[disabled]{opacity:.35;cursor:default}
+
+[dir="ltr"] .av-arr{display:inline-block;transform:scaleX(-1)}
 .av-count{min-width:4.5em;text-align:center;font-size:.9rem;color:var(--ink-dim);font-variant-numeric:tabular-nums}
-.av-ph{margin:6px 0 30px;padding:48px 24px;border-radius:var(--edge);border:1px dashed var(--hair-strong, var(--hair));
-       background:var(--panel-2);text-align:center;color:var(--ink-dim)}
 
 .av-end{margin-top:40px;padding:30px 28px;border-radius:var(--edge);background:var(--panel-2)}
 .av-end p{margin:0 0 12px;color:var(--ink-dim);line-height:1.8}
@@ -1522,7 +1522,36 @@ html{scroll-padding-top:88px}
     <h2 class="h-l" id="avShots" data-i18n="av.shots.h">What you see on go-live day</h2>
     <p class="av-note" data-i18n="av.note"><strong>Note:</strong> to protect the customer's privacy, the screens in this article show <strong>a sample plant with demo data</strong>. The structure, the measures and the method are the same as what went live.</p>
 
-<div class="av-ph" id="avPh"><p data-i18n="av.ph">The English screens are on their way.</p></div>
+    <div class="av-car" role="region" aria-roledescription="carousel" aria-labelledby="avShots">
+      <div class="av-track" id="avTrack" tabindex="0">
+        <figure class="av-slide">
+          <a href="../../../assets/av-1.en@2x.webp" target="_blank" rel="noopener"><img src="../../../assets/av-1.en.webp" srcset="../../../assets/av-1.en.webp 1100w, ../../../assets/av-1.en@2x.webp 1920w" sizes="(min-width:780px) 720px, calc(100vw - 56px)" width="1100" height="612" alt="Good units year to date, against last year" data-i18n-alt="av.shot.1" loading="lazy"></a>
+          <figcaption data-i18n="av.shot.1">Good units year to date, against last year</figcaption>
+        </figure>
+        <figure class="av-slide">
+          <a href="../../../assets/av-7.en@2x.webp" target="_blank" rel="noopener"><img src="../../../assets/av-7.en.webp" srcset="../../../assets/av-7.en.webp 1100w, ../../../assets/av-7.en@2x.webp 1920w" sizes="(min-width:780px) 720px, calc(100vw - 56px)" width="1100" height="612" alt="OEE and its components by month" data-i18n-alt="av.shot.8" loading="lazy"></a>
+          <figcaption data-i18n="av.shot.8">OEE and its components by month</figcaption>
+        </figure>
+        <figure class="av-slide">
+          <a href="../../../assets/av-2.en@2x.webp" target="_blank" rel="noopener"><img src="../../../assets/av-2.en.webp" srcset="../../../assets/av-2.en.webp 1100w, ../../../assets/av-2.en@2x.webp 1920w" sizes="(min-width:780px) 720px, calc(100vw - 56px)" width="1100" height="612" alt="OEE by work center, sorted by machine hours" data-i18n-alt="av.shot.3" loading="lazy"></a>
+          <figcaption data-i18n="av.shot.3">OEE by work center, sorted by machine hours</figcaption>
+        </figure>
+        <figure class="av-slide">
+          <a href="../../../assets/av-3.en@2x.webp" target="_blank" rel="noopener"><img src="../../../assets/av-3.en.webp" srcset="../../../assets/av-3.en.webp 1100w, ../../../assets/av-3.en@2x.webp 1920w" sizes="(min-width:780px) 720px, calc(100vw - 56px)" width="1100" height="612" alt="Downtime hours by stop category" data-i18n-alt="av.shot.4" loading="lazy"></a>
+          <figcaption data-i18n="av.shot.4">Downtime hours by stop category</figcaption>
+        </figure>
+        <figure class="av-slide">
+          <a href="../../../assets/av-5.en@2x.webp" target="_blank" rel="noopener"><img src="../../../assets/av-5.en.webp" srcset="../../../assets/av-5.en.webp 1100w, ../../../assets/av-5.en@2x.webp 1920w" sizes="(min-width:780px) 720px, calc(100vw - 56px)" width="1100" height="612" alt="Data control: a 0.0 gap against the source system" data-i18n-alt="av.shot.5" loading="lazy"></a>
+          <figcaption data-i18n="av.shot.5">Data control: a 0.0 gap against the source system</figcaption>
+        </figure>
+      </div>
+      <div class="av-ctl" hidden>
+        <button type="button" id="avPrev" aria-label="Previous screen" data-i18n-al="av.prev" aria-controls="avTrack"><span class="av-arr" aria-hidden="true">&rsaquo;</span></button>
+        <span class="av-count" id="avCount" dir="ltr" aria-live="polite">1 / 5</span>
+        <button type="button" id="avNext" aria-label="Next screen" data-i18n-al="av.next" aria-controls="avTrack"><span class="av-arr" aria-hidden="true">&lsaquo;</span></button>
+      </div>
+    </div>
+
     <p class="av-demo"><a class="av-demo-btn" href="https://app.powerbi.com/view?r=eyJrIjoiZDBmMzM0ZmItMGE4Ny00NGUzLWE4ZjYtNzZhZjVlZDdhNWQ0IiwidCI6IjhhMTAyOTdlLTAyYzEtNGI1MC05YmFlLWY5MWY0OGM5MjVlNSIsImMiOjl9" target="_blank" rel="noopener" id="avDemo" data-i18n="av.demo">See the demo</a></p>
 
     <h3 data-i18n="av.s1.h">We grew 10%. So why not open the champagne?</h3>
@@ -1766,7 +1795,6 @@ html{scroll-padding-top:88px}
     "av.shot.8":"OEE and its components by month",
     "av.prev":"Previous screen",
     "av.next":"Next screen",
-    "av.ph":"The English screens are on their way.",
     "av.s1.h":"We grew 10%. So why not open the champagne?",
     "av.s1.1":"The first screen shows 2.2 million good units year to date, almost 10% more than last year. Sounds excellent.",
     "av.s1.2":"But on the same screen, in the corner, there's performance: 85.4%, against a target of 94%, and lower than last year too.",
