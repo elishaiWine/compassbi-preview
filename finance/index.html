@@ -1373,7 +1373,7 @@ html.still .bl-hub .bl-pillar,html.still .bl-hub .bl-pillar::after,html.still .b
 @media (prefers-reduced-motion:no-preference){ html{scroll-behavior:smooth} }
 
 .mf-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;
-        padding-block:18px;border-bottom:1px solid var(--hair, #E4E0D8)}
+        padding:18px 0;border-bottom:1px solid var(--hair, #E4E0D8)}
 
 html{scroll-padding-top:88px}
 .mf-bar{position:sticky;top:0;z-index:20;background:var(--white, #fff)}
@@ -1383,7 +1383,7 @@ html{scroll-padding-top:88px}
 .mf-nav .btn{min-height:44px;padding:10px 20px;font-size:.92rem;white-space:nowrap}
 @media (max-width:559px){
   .mf-nav-link{display:none}
-  .mf-bar{padding-block:12px;gap:10px}
+  .mf-bar{padding:12px 0;gap:10px}
   .mf-nav .btn{padding:10px 14px}
 }
 
@@ -1407,7 +1407,7 @@ html{scroll-padding-top:88px}
   .mf-hero{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;padding-block:64px 72px}
 }
 
-.mf-sec{padding-block:56px;border-top:1px solid var(--hair, #E4E0D8)}
+.mf-sec{padding:56px 0;border-top:1px solid var(--hair, #E4E0D8)}
 .mf-sec h2{margin:0 0 18px}
 .mf-sec > p{max-width:62ch;color:var(--ink-dim)}
 
@@ -1471,7 +1471,7 @@ html{scroll-padding-top:88px}
 .mf-form .h-l{font-size:clamp(1.4rem,2.4vw,1.9rem)}
 @media (max-width:560px){
   .mf-hero{padding-block:32px 40px}
-  .mf-sec{padding-block:40px}
+  .mf-sec{padding:40px 0}
   .mf-ctas .btn{width:100%}
   .mf-form .modal-row{grid-template-columns:1fr}
 }
@@ -1482,6 +1482,8 @@ html{scroll-padding-top:88px}
   .mf-cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 .mf-card .mf-go{font-weight:700;color:var(--indigo, #21076A);text-decoration:underline;text-underline-offset:3px;width:fit-content}
+.mf-ai-note{margin:18px 0 0;max-width:62ch;color:var(--ink-dim)}
+.mf-ai-note a{color:var(--blue-text,#2F63B0)}
 </style>
 
 <a class="skip" href="#main" data-i18n="ui.skip">דילוג לתוכן</a>
@@ -1586,6 +1588,7 @@ html{scroll-padding-top:88px}
       <li data-i18n="mf.how.2"><strong>בוחרים מודול ראשון.</strong> בקרת תקציב או רווח והפסד, לפי מה שדוחק יותר.</li>
       <li data-i18n="mf.how.3"><strong>עולים לאוויר.</strong> דשבורדים מעל מחסן נתונים אחד, עם מספרים עקביים בכל הדוחות.</li>
     </ol>
+    <p class="mf-ai-note" data-i18n="mf.ai.note">זמינה תוספת AI: שואלים את המודול בשפה חופשית. <a href="../ai/">לדף ה-AI</a></p>
   </section>
 
   <section class="wrap mf-sec" aria-labelledby="mfFaq">
@@ -1762,6 +1765,7 @@ html{scroll-padding-top:88px}
     "mf.how.1":"<strong>Connect to Priority.</strong> No changes to your ERP processes.",
     "mf.how.2":"<strong>Choose a first module.</strong> Budget control or P&amp;L, whichever is more pressing.",
     "mf.how.3":"<strong>Go live.</strong> Dashboards on one data warehouse, with consistent numbers across every report.",
+    "mf.ai.note":"AI add-on available: ask this module in plain language. <a href=\"../ai/\">See the AI page</a>",
     "mf.faq.h":"Frequently asked questions",
     "mf.faq.1.q":"What do budget control and P&amp;L show?",
     "mf.faq.1.a":"In budget control: budget, execution and remainder, budget lines with variance in money and percent, and variance by month. In P&amp;L: a report for every profit center, company and the group in one structure, comparison with the same period and with budget, and a path from a report line to the entries behind it.",
