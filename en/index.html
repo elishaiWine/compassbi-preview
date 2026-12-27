@@ -1771,6 +1771,14 @@ html.still .bl-hub .bl-pillar,html.still .bl-hub .bl-pillar::after,html.still .b
   .bl-hub .bl-pillars{gap:4px}
   .bl-pillars .bl-pillar{padding:16px 2px;font-size:.75rem}
 }
+
+.om-teaser{display:flex;align-items:center;justify-content:space-between;gap:20px 48px;padding:32px 36px;
+  border-radius:var(--edge);background:var(--panel);box-shadow:var(--ring),var(--elev-1)}
+.om-teaser .h-s{margin:0 0 8px}
+.om-teaser p.eyebrow{margin:0 0 10px;color:var(--brass-label);line-height:1.4}
+.om-teaser p{margin:0;max-width:62ch;color:var(--ink-dim);line-height:1.65}
+.om-teaser a.link-arrow{flex:none;text-decoration:none}
+@media (max-width:759px){.om-teaser{flex-direction:column;align-items:flex-start;padding:26px 24px}}
 </style>
 
 <div class="atmos" aria-hidden="true"></div>
@@ -1937,6 +1945,19 @@ html.still .bl-hub .bl-pillar,html.still .bl-hub .bl-pillar::after,html.still .b
             <h3 class="h-s" data-i18n="home.problem.3.h">Knowledge in One Head</h3>
             <p data-i18n="home.problem.3.p">Whoever builds the report is a single point of failure. A holiday, and the month closes blind.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="snug">
+      <div class="wrap">
+        <div class="om-teaser reveal">
+          <div>
+            <p class="eyebrow" data-i18n="home.om.eb">Outcome-Based Measurement</p>
+            <h2 class="h-s" data-i18n="home.om.h">Which numbers do you want to change?</h2>
+            <p data-i18n="home.om.p">In sales, for example: discount rate, profitability and target attainment. Every KPI has a starting point, a target and an owner on your side. You see whether the number is moving, and decide what to do when it isn't.</p>
+          </div>
+          <a class="link-arrow" href="outcome-measurement/" data-i18n="home.om.link">How it works <span aria-hidden='true'>→</span></a>
         </div>
       </div>
     </section>
@@ -2508,6 +2529,19 @@ html.still .bl-hub .bl-pillar,html.still .bl-hub .bl-pillar::after,html.still .b
       </div>
     </section>
 
+    <section class="snug">
+      <div class="wrap">
+        <div class="om-teaser reveal">
+          <div>
+            <p class="eyebrow" data-i18n="svc.om.eb">Outcome-Based Measurement</p>
+            <h2 class="h-s" data-i18n="svc.om.h">Which numbers do you want to change?</h2>
+            <p data-i18n="svc.om.p">In sales, for example: discount rate, profitability and target attainment. Every KPI has a starting point, a target and an owner on your side. You see whether the number is moving, and decide what to do when it isn't.</p>
+          </div>
+          <a class="link-arrow" href="outcome-measurement/" data-i18n="svc.om.link">How it works <span aria-hidden='true'>→</span></a>
+        </div>
+      </div>
+    </section>
+
     <section class="summon snug">
       <div class="wrap">
         <div class="inner reveal">
@@ -2960,6 +2994,10 @@ html.still .bl-hub .bl-pillar,html.still .bl-hub .bl-pillar::after,html.still .b
     "home.sol.2.p":"Flags exceptions, and hands them to an owner.",
     "home.sol.3.h":"Compass Brief",
     "home.sol.3.p":"Prepares the manager's decisions for the morning.",
+    "home.om.eb":"Outcome-Based Measurement",
+    "home.om.h":"Which numbers do you want to change?",
+    "home.om.p":"In sales, for example: discount rate, profitability and target attainment. Every KPI has a starting point, a target and an owner on your side. You see whether the number is moving, and decide what to do when it isn't.",
+    "home.om.link":"How it works <span aria-hidden='true'>→</span>",
     "home.sol.link":"Explore the four packages <span aria-hidden='true'>→</span>",
     "home.bl.h":"One Business Language, Everywhere.",
     "home.bl.p1":"All your business definitions live in one place: what a customer is, profit, available stock and overdue debt.",
@@ -3209,6 +3247,10 @@ html.still .bl-hub .bl-pillar,html.still .bl-hub .bl-pillar::after,html.still .b
     "svc.mod.8.p":"Discover how many working hours truly drive value, and where time is being wasted.",
     "svc.mod.9.h":"Warehouse Management (WMS)",
     "svc.mod.9.p":"What is really happening in the warehouse, and what is still open for today.",
+    "svc.om.eb":"Outcome-Based Measurement",
+    "svc.om.h":"Which numbers do you want to change?",
+    "svc.om.p":"In sales, for example: discount rate, profitability and target attainment. Every KPI has a starting point, a target and an owner on your side. You see whether the number is moving, and decide what to do when it isn't.",
+    "svc.om.link":"How it works <span aria-hidden='true'>→</span>",
     "svc.cta.h":"Not sure where to start? Almost always with Compass.",
     "svc.cta.p":"In our discovery call, we'll assess your needs and recommend a roadmap - even if we conclude that conditions aren't yet ripe for the project.",
 
